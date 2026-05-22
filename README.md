@@ -1,5 +1,5 @@
 # NoDisconnect-Releases
-A mod that prevents you from being disconnected when you minimize the app
+A mod that prevents you from being disconnected from multiplayer servers when you minimize the app
 
 Thanks to [DreamGuXiang](https://github.com/dreamguxiang) for helping make this possible.
 
